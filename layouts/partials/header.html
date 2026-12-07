@@ -16,8 +16,8 @@
       <span></span>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="#features">Features</a>
-      <a href="#security">Security</a>
+      <a href="{{ if .IsHome }}#features{{ else }}{{ "/" | relURL }}#features{{ end }}">Features</a>
+      <a href="{{ if .IsHome }}#security{{ else }}{{ "/" | relURL }}#security{{ end }}">Security</a>
       <a href="{{ site.Params.docsURL }}" target="_blank" rel="noopener">Docs</a>
       <a href="{{ site.Params.githubRepo }}" target="_blank" rel="noopener">
         {{- partial "icon-github.html" . -}}
