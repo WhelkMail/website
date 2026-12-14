@@ -2,7 +2,7 @@
 title: "How to Access Your Email From Any Browser Without Installing an Email Client"
 description: "Learn how to access your existing IMAP email accounts from any browser using a web-based email client, without installing desktop software or changing your email provider."
 date: 2026-12-13T09:30:00+01:00
-lastmod: 2026-13-14T09:30:00+01:00
+lastmod: 2026-12-13T09:30:00+01:00
 sitemap:
   priority: 0.7
   changefreq: monthly
